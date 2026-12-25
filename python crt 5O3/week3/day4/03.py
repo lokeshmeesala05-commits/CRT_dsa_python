@@ -36,7 +36,7 @@ def sum_all_even(root):
 def height(root):
     if root==None:
         return -1
-    return 1+max(height(root.left)+height(root.right))
+    return 1+max(height(root.left),height(root.right))
 
 root=Node(10)
 root.left=Node(5)
